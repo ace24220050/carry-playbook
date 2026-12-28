@@ -21,7 +21,7 @@ Category: **`#workplace-efficiency`**
 
 ## Participant actions still required
 
-- [ ] **Record the demo video** from `docs/DEMO_VIDEO_SCRIPT.md`. Keep it under three minutes, mention the AWS Amplify Your Ideas competition out loud, and show the production app. The concise script is about 345 words of narration and is timed to 2:45.
+- [ ] **Record the demo video** from `docs/DEMO_VIDEO_SCRIPT.md`. Keep it under three minutes, mention the AWS Amplify Your Ideas competition out loud, and show the production app. The concise script has about 325 words of narration and is timed to 2:45.
 - [ ] **Upload the video publicly** to YouTube, Vimeo, Facebook Video, or Youku. The description's first characters must be `#AWSAmplifyCompetition`. A 16:9 thumbnail is ready at `docs/screenshots/video-thumbnail.png`.
 - [ ] **Send the public video URL** to the build assistant so the app footer, README, and article can be updated and redeployed.
 - [ ] **Publish the Builder Center article** from `docs/BUILDER_CENTER_ARTICLE.md` after replacing the video placeholder. It is over 500 words and includes the overview/problem, aha moment, builder tip, lessons learned, running cost, category tag, and links to the live app, code, and video.
