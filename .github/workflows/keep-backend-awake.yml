@@ -1,0 +1,25 @@
+name: Keep production backend awake
+
+on:
+  schedule:
+    # Daily at 05:23 UTC. The free Amplify Gen 3 plan can pause an unused
+    # backend after seven days, so a tiny health check keeps the demo awake.
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping the production health endpoint
+        run: |
+          curl --fail --silent --show-error --max-time 30 \
+            https://carry-playbook.backend.amplify.app/health
+      - name: Confirm the public site answers
+        run: |
+          curl --fail --silent --show-error --max-time 30 \
+            --output /dev/null \
+            https://carry-playbook.amplify.app/

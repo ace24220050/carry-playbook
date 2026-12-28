@@ -1,0 +1,4 @@
+# AWS Agent Toolkit — aws-amplify skill installation
+# Executed in this repository on 2026-12-28.
+# Command: aws agent-toolkit add-skill --skill-name aws-amplify --agent codex
+  Installed aws-amplify (v3) to Codex → C:\Users\hacker\Desktop\book\carry-playbook/.agents\skills/.

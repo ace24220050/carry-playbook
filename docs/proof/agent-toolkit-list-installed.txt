@@ -1,0 +1,9 @@
+{
+    "skills": [
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-amplify",
+            "path": "C:\\Users\\hacker\\Desktop\\book\\carry-playbook/.agents\\skills\\aws-amplify\\SKILL.md"
+        }
+    ]
+}

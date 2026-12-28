@@ -1,0 +1,17 @@
+# Preview backend integration check — 2026-12-28
+# Command: node scripts/backend-check.mjs (against the preview environment only)
+# The two temporary users created for this check were deleted afterwards.
+Preview backend: https://source-upload-c6bb8a--carry-playbook.backend.amplify.app
+Creating two temporary users...
+User A ready (2zOmesargDtEIDHll4lxs3yL6nfS1wtU)
+User B ready (XlsFlN9AVaKWAevsP6RkBzha7cZtJdnq)
+A wrote a closed project and a proposed lesson.
+PASS: RLS hides A’s rows from B.
+PASS: B cannot write into A’s playbook (code=WRITE_CONFLICT message=the write was refused: it conflicts with an existing row or a constraint, or a row-level security policy does not allow it).
+PASS: B cannot promote A’s lesson (code=P0002 message=lesson not found).
+PASS: anon cannot read playbooks (code=42501 message=permission denied for table playbooks).
+PASS: anon cannot execute create_playbook (code=42501 message=permission denied for function create_playbook).
+PASS: versions are immutable (code=42501 message=permission denied for table playbook_versions).
+PASS: lesson promoted into v2; current pointer moved; project stayed on v1.
+
+ALL BACKEND CHECKS PASSED
