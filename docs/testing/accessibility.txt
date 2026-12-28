@@ -1,0 +1,9 @@
+# Accessibility scan — 2026-12-28
+# Tool: axe-core 4.14.1
+# Rules: WCAG 2.0, 2.1, and 2.2 levels A and AA
+# Pages: rendered public pages (desktop 1440x1000, mobile 390x844)
+# Landing entrance animations were allowed to finish before measuring.
+Landing (desktop): 0 violations
+Sign in: 0 violations
+Create account: 0 violations
+Landing (mobile): 0 violations

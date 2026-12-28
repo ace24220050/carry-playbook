@@ -51,6 +51,10 @@ Covered flows:
 
 The temporary accounts from these browser runs (including the guest account) were deleted from the preview backend after testing.
 
+## Accessibility
+
+Axe-core 4.14.1 scanned the public landing, sign-in, and sign-up pages at desktop and mobile widths under the WCAG 2.0, 2.1, and 2.2 A/AA rule tags. After fixing the flagged small-text contrast issues, all four page scans reported 0 violations. The scan waits for the landing page's entrance animation to finish before measuring. Captured result: [accessibility.txt](accessibility.txt).
+
 ## Tooling notes
 
 - `pnpm build` (TypeScript project build plus Vite production build) passed.

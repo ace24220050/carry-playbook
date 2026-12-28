@@ -171,6 +171,7 @@ One free-plan detail matters for judging: an unused backend can pause after seve
 - `pnpm build`: passed.
 - `pnpm lint`: 0 errors.
 - GitHub Actions runs `pnpm install --frozen-lockfile`, `pnpm lint`, and `pnpm build` on pushes and pull requests: [.github/workflows/ci.yml](.github/workflows/ci.yml).
+- Axe-core scanned the landing, sign-in, and sign-up pages at desktop and mobile widths: 0 WCAG A/AA violations. Captured output: [docs/testing/accessibility.txt](docs/testing/accessibility.txt).
 - All temporary test users created for these checks were deleted from the preview environment after testing.
 
 The automated tests are not a substitute for the deployed preview: the optional local `db lint` step was unavailable because this environment had no local Postgres client. The same RLS and RPC behavior was exercised against the deployed preview Data API instead.
