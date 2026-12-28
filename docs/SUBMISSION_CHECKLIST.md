@@ -21,10 +21,9 @@ Category: **`#workplace-efficiency`**
 
 ## Participant actions still required
 
-- [ ] **Record the demo video** from `docs/DEMO_VIDEO_SCRIPT.md`. Keep it under three minutes, mention the AWS Amplify Your Ideas competition out loud, and show the production app. The concise script has about 325 words of narration and is timed to 2:45.
-- [ ] **Upload the video publicly** to YouTube, Vimeo, Facebook Video, or Youku. The description's first characters must be `#AWSAmplifyCompetition`. A 16:9 thumbnail is ready at `docs/screenshots/video-thumbnail.png`.
-- [ ] **Send the public video URL** to the build assistant so the app footer, README, and article can be updated and redeployed.
-- [ ] **Publish the Builder Center article** from `docs/BUILDER_CENTER_ARTICLE.md` after replacing the video placeholder. It is over 500 words and includes the overview/problem, aha moment, builder tip, lessons learned, running cost, category tag, and links to the live app, code, and video.
+- [x] **Record the demo video and upload it publicly:** https://youtu.be/jK46eOO439w. YouTube reports it public, the title is set, the description starts with `#AWSAmplifyCompetition`, and auto-captions confirm the spoken “AWS Amplify your ideas” mention.
+- [ ] **Trim the demo video to under 3:00.** The upload currently measures **3:02**. Trim from the end or a pause, keep the opening competition mention, save, and confirm the final duration. Send the final URL if it changes.
+- [ ] **Publish the Builder Center article** from `docs/BUILDER_CENTER_ARTICLE.md` (the video link is filled in). It is over 500 words and includes the overview/problem, aha moment, builder tip, lessons learned, running cost, category tag, and links to the live app, code, and video.
 - [ ] **Send the public article URL** to the build assistant so the app footer and README can be updated.
 - [ ] **Check the final production app** after the link-update deploy: footer links, one-click demo, and public video/article URLs.
 - [ ] **Confirm the GitHub repository is public**, has the README and MIT license, and the Agent Toolkit proof files are visible.

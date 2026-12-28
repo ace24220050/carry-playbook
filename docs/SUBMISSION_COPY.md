@@ -18,7 +18,7 @@ These are the short-form fields and links for the competition submission and for
 
 - **Live app:** https://carry-playbook.amplify.app
 - **Public repository:** https://github.com/ace24220050/carry-playbook
-- **Demo video:** {{DEMO_VIDEO_URL}}
+- **Demo video:** https://youtu.be/jK46eOO439w
 - **Builder Center article:** {{BUILDER_CENTER_ARTICLE_URL}}
 - **Agent Toolkit proof:** https://github.com/ace24220050/carry-playbook/blob/main/docs/proof/agent-toolkit-install.txt
 
@@ -49,4 +49,4 @@ Source: https://github.com/ace24220050/carry-playbook
 
 ## Before submitting
 
-Replace the two placeholders above with the public video URL and the published Builder Center article URL. Make sure the Google/YouTube visibility is **Public** and that the video description starts with `#AWSAmplifyCompetition`.
+Replace the Builder Center article placeholder above with the published article URL. The video URL is filled in. Confirm the YouTube video is **Public**, under three minutes, and that its description starts with `#AWSAmplifyCompetition`. The current upload measures 3:02, so it still needs a short trim for strict compliance.

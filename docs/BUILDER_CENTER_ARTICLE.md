@@ -74,7 +74,7 @@ The other lesson was to keep the deployment path boring. I used the free `amplif
 
 - **Live app:** [carry-playbook.amplify.app](https://carry-playbook.amplify.app) — select **Try the live demo**.
 - **Source code:** [github.com/ace24220050/carry-playbook](https://github.com/ace24220050/carry-playbook) — MIT licensed.
-- **Demo video:** {{DEMO_VIDEO_URL}}
+- **Demo video:** [Carry - the playbook that learns | AWS Amplify Your Ideas](https://youtu.be/jK46eOO439w)
 - **Agent Toolkit proof:** [docs/proof/agent-toolkit-install.txt](https://github.com/ace24220050/carry-playbook/blob/main/docs/proof/agent-toolkit-install.txt)
 
 Carry is an original app built for the AWS Amplify Your Ideas competition. If a post-mortem should be a diff to the future, this is the smallest tool I could find that makes that true.
@@ -86,7 +86,7 @@ Carry is an original app built for the AWS Amplify Your Ideas competition. If a 
 ## Publishing notes (not part of the article)
 
 - Publish this on AWS Builder Center with the category tag `#workplace-efficiency`.
-- Replace `{{DEMO_VIDEO_URL}}` with the public video URL before publishing.
+- The demo video link is filled in. Before publishing, confirm the video is still public and under the three-minute limit. It currently measures 3:02, so trim it if the host allows.
 - Suggested images from the repository if the editor supports uploads:
   - `docs/screenshots/overview.png` — the sample workspace with one lesson waiting.
   - `docs/screenshots/review-diff.png` — the lesson shown as an actual diff.

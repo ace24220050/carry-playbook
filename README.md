@@ -4,7 +4,7 @@
 
 Carry turns every finished project into a proposed diff to a versioned playbook. Approve it, and the next project starts with the change — while work already in flight stays pinned to the version it started on.
 
-[Live app](https://carry-playbook.amplify.app) · [Source](https://github.com/ace24220050/carry-playbook) · `#workplace-efficiency`
+[Live app](https://carry-playbook.amplify.app) · [Demo video](https://youtu.be/jK46eOO439w) · [Source](https://github.com/ace24220050/carry-playbook) · `#workplace-efficiency`
 
 Built for the [AWS Amplify Your Ideas](https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas) competition.
 
