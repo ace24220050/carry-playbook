@@ -170,6 +170,7 @@ One free-plan detail matters for judging: an unused backend can pause after seve
 - Browser checks (headless Chrome, real browser, deployed preview backend): landing, auth, one-click guest demo, diff review, promotion to v3, provenance, pinned projects, lessons, mobile layout and drawer, sign-out/sign-in, first-run onboarding, new project, checklist, closeout, lesson composer, rejection, approval, and edit/remove promotion. Zero page errors and zero console errors were observed.
 - `pnpm build`: passed.
 - `pnpm lint`: 0 errors.
+- GitHub Actions runs `pnpm install --frozen-lockfile`, `pnpm lint`, and `pnpm build` on pushes and pull requests: [.github/workflows/ci.yml](.github/workflows/ci.yml).
 - All temporary test users created for these checks were deleted from the preview environment after testing.
 
 The automated tests are not a substitute for the deployed preview: the optional local `db lint` step was unavailable because this environment had no local Postgres client. The same RLS and RPC behavior was exercised against the deployed preview Data API instead.

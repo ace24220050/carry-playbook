@@ -56,7 +56,7 @@ The installed skill is checked into `.agents/skills/aws-amplify`, and the instal
 
 My tip for other builders is not “use more tooling.” It is to let the tooling be specific. The Amplify skill gave me opinionated rules for the exact things that are easy to get subtly wrong: owner columns, RLS policies that match each operation, function search paths and execute grants, and the order of a preview-before-production deploy. Treat that guidance as a checklist, then verify the important claims against the deployed backend.
 
-The second resource was the preview environment itself. The optional local database lint tool was unavailable in my setup, so I verified the important database boundaries against the deployed preview with two real users and repeated the checks after deployment. A check that exercises the real path is worth more than a green box next to a different one.
+The second resource was the preview environment itself. The optional local database lint tool was unavailable in my setup, so I verified the important database boundaries against the deployed preview with two real users. A check that exercises the real path is worth more than a green box next to a different one.
 
 ## What I learned and what I would change
 
