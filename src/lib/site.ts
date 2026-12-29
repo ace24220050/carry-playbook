@@ -6,6 +6,7 @@ export const SITE = {
   competitionUrl:
     'https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas',
   repoUrl: 'https://github.com/ace24220050/carry-playbook',
-  articleUrl: '',
+  articleUrl:
+    'https://builder.aws.com/content/3O8dbKLmJTxru7NDSiCRMjQQfgl/carry-the-playbook-that-learns',
   videoUrl: 'https://youtu.be/jK46eOO439w',
 } as const
