@@ -105,8 +105,7 @@ src/
   lib/          Router, types, diffing, provenance helpers, formatting, demo seed
   styles/       Foundation, landing, auth/onboarding, app
 migrations/     20261228134859_create_carry_schema.sql
-scripts/        backend-check.mjs (preview-only RLS + promotion integration check)
-docs/           proof, testing evidence, screenshots, submission drafts
+docs/           Agent Toolkit proof and README screenshots
 .agents/skills/ aws-amplify skill installed with AWS Agent Toolkit
 ```
 
@@ -164,17 +163,13 @@ One free-plan detail matters for judging: an unused backend can pause after seve
 
 [.github/workflows/keep-backend-awake.yml](.github/workflows/keep-backend-awake.yml)
 
-## Testing
+## Verification
 
-- Backend integration check (preview, two temporary users): owner isolation, anon denial, cross-tenant write denial, immutable versions, promotion, and pinned versions. See [docs/testing/README.md](docs/testing/README.md) and the captured [backend-check.txt](docs/testing/backend-check.txt).
-- Browser checks (headless Chrome, real browser, deployed preview backend): landing, auth, one-click guest demo, diff review, promotion to v3, provenance, pinned projects, lessons, mobile layout and drawer, sign-out/sign-in, first-run onboarding, new project, checklist, closeout, lesson composer, rejection, approval, and edit/remove promotion. Zero page errors and zero console errors were observed.
-- `pnpm build`: passed.
-- `pnpm lint`: 0 errors.
-- GitHub Actions runs `pnpm install --frozen-lockfile`, `pnpm lint`, and `pnpm build` on pushes and pull requests: [.github/workflows/ci.yml](.github/workflows/ci.yml).
-- Axe-core scanned the landing, sign-in, and sign-up pages at desktop and mobile widths: 0 WCAG A/AA violations. Captured output: [docs/testing/accessibility.txt](docs/testing/accessibility.txt).
-- All temporary test users created for these checks were deleted from the preview environment after testing.
-
-The automated tests are not a substitute for the deployed preview: the optional local `db lint` step was unavailable because this environment had no local Postgres client. The same RLS and RPC behavior was exercised against the deployed preview Data API instead.
+- The deployed preview backend was checked with temporary users: owner isolation, anonymous denial, cross-tenant write denial, immutable versions, promotion, and pinned projects. All temporary users were deleted.
+- Browser checks covered the demo, auth, onboarding, project closeout, lesson review, rejection and approval, and mobile layout with zero page or console errors.
+- `pnpm build` and `pnpm lint` pass (0 errors; 8 advisory warnings).
+- Axe-core scans of the public landing, sign-in, and sign-up pages reported 0 WCAG A/AA violations.
+- The optional local `db lint` step was unavailable without a local Postgres client; runtime RLS and RPC behavior were verified against the deployed Data API instead.
 
 ## Known limits and next steps
 
